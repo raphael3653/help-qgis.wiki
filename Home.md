@@ -11,9 +11,9 @@ Identifica vértices de linhas ou polígonos cujos ângulos estão próximos (de
 
 Os parâmetros do processo são descritos na tabela abaixo, seguindo a ordem em que são apresentados na interface:
 
-Parâmetro  |Tipo
---------- | ------
-Camada de entrada | Camada vetorial
-Processar apenas feições selecionadas | Booleano
-Tolerância angular em graus decimais| Real
-Flags | Camada vetorial
+Parâmetro  |Tipo|Opcional|Descrição|
+--------- | ------|------|---------|Não|Camada a ser processada em busca de ângulos incorretos.|
+Camada de entrada | Camada vetorial|
+Processar apenas feições selecionadas | Booleano|
+Tolerância angular em graus decimais| Real|
+Flags | Camada vetorial|
