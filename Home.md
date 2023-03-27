@@ -2,16 +2,15 @@
 <!--StartFragment--><h2>Processos de Identificação</h2>
 <h3><a id="user-content-identificar-erros-na-modelagem-do-terreno" class="anchor" aria-hidden="true" href="https://github.com/dsgoficial/DsgTools/wiki/DSGTools-Provedor-de-Algoritmos#identificar-erros-na-modelagem-do-terreno"><svg class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"></svg></a></h3><h3>Identificar Erros na Modelagem do Terreno</h3>
 <p>Identifica erros nas curvas de nível da região, como cotas 
-incorretas, curvas de nível faltando, interseção de curvas, entre 
-outros.</p>
+incorretas, curvas de nível faltando, interseção de curvas.</p>
 <p>Os parâmetros do processo são descritos na tabela abaixo, seguindo a ordem em que são apresentados na interface:</p>
 
 
 Parâmetro | Tipo | Opcional | Descrição
 -- | -- | -- | --
-Camada de entrada | Camada vetorial | Não | Camada a ser processada em busca de ângulos incorretos.
+Camada de entrada | Camada vetorial | Não | Camada da curva de nível a ser processada em busca de ângulos incorretos.
 Processar apenas feições selecionadas | Booleano | Não | Indica se o algoritmo deve ser executado apenas para as feições selecionadas da camada de entrada.
-Campo de valor da cota | Atributo | Não | Atributo da camada contendo os valores das cotas.
+Campo de valor da cota | Atributo | Não | Atributo da camada contendo os valores das cotas. 
 Tolerância | Real | Não | Equidistância entre as curvas de nível.
 Camada de limite geográfico | Camada vetorial | Não | Camada a ser usada como limite da área de analise do algoritmo.
 Flags do tipo linha | Camada vetorial | Sim | Camada na qual serão exibidos os flags do algoritmo do tipo linha e seu local.
