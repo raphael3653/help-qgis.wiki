@@ -10,3 +10,10 @@ Os parâmetros do processo são descritos na tabela abaixo, seguindo a ordem em 
 Identifica vértices de linhas ou polígonos cujos ângulos estão próximos (dentro da tolerância) de 90º, porém, não foram construídos como tal, apontando erro na construção.
 
 Os parâmetros do processo são descritos na tabela abaixo, seguindo a ordem em que são apresentados na interface:
+
+Parâmetro  |Tipo
+--------- | ------
+Camada de entrada | Camada vetorial
+Processar apenas feições selecionadas | Booleano
+Tolerância angular em graus decimais| Real
+Flags | Camada vetorial
