@@ -1,8 +1,9 @@
 <html><body>
-<!--StartFragment--><h3>Identificar Ângulos de Construção Incorretos</h3>
-<p>Identifica vértices de linhas ou polígonos cujos ângulos estão 
-próximos (dentro da tolerância) de 90º, porém, não foram construídos 
-como tal, apontando erro na construção.</p>
+<!--StartFragment--><h2>Processos de Identificação</h2>
+<h3><a id="user-content-identificar-erros-na-modelagem-do-terreno" class="anchor" aria-hidden="true" href="https://github.com/dsgoficial/DsgTools/wiki/DSGTools-Provedor-de-Algoritmos#identificar-erros-na-modelagem-do-terreno"><svg class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"></svg></a></h3><h3>Identificar Erros na Modelagem do Terreno</h3>
+<p>Identifica erros nas curvas de nível da região, como cotas 
+incorretas, curvas de nível faltando, interseção de curvas, entre 
+outros.</p>
 <p>Os parâmetros do processo são descritos na tabela abaixo, seguindo a ordem em que são apresentados na interface:</p>
 
 
@@ -10,30 +11,12 @@ Parâmetro | Tipo | Opcional | Descrição
 -- | -- | -- | --
 Camada de entrada | Camada vetorial | Não | Camada a ser processada em busca de ângulos incorretos.
 Processar apenas feições selecionadas | Booleano | Não | Indica se o algoritmo deve ser executado apenas para as feições selecionadas da camada de entrada.
-Tolerância angular em graus decimais | Real | Não | Indica a diferença máxima, em relação a 90º, que um ângulo pode ter para ser considerado incorreto.
-Flags | Camada vetorial | Sim | Camada na qual serão exibidos os flags do algoritmo e seu local.
+Campo de valor da cota | Atributo | Não | Atributo da camada contendo os valores das cotas.
+Tolerância | Real | Não | Equidistância entre as curvas de nível.
+Camada de limite geográfico | Camada vetorial | Não | Camada a ser usada como limite da área de analise do algoritmo.
+Flags do tipo linha | Camada vetorial | Sim | Camada na qual serão exibidos os flags do algoritmo do tipo linha e seu local.
+Flags do tipo ponto | Camada vetorial | Sim | Camada na qual serão exibidos os flags do algoritmo do tipo ponto e seu local.
 
 <!--EndFragment-->
-</body>
-</html>
-
-
-<html><body>
-<!--StartFragment--><h3>Identificar ângulos fora de limites</h3>
-<p>Identifica vértices de feições (polígonos ou linhas) que possuem 
-ângulo com vértices consecutivos menores que um limite preestabelecido 
-(tolerância).</p>
-<p>Os parâmetros do processo são descritos na tabela abaixo, seguindo a ordem em que são apresentados na interface:</p>
-
-
-Parâmetro | Tipo | Opcional | Descrição
--- | -- | -- | --
-Camada de entrada | Camada vetorial | Não | Camada a ser processada em busca de ângulos pequenos.
-Processar apenas feições selecionadas | Booleano | Não | Indica se o algoritmo deve ser executado apenas para as feições selecionadas da camada de entrada.
-Ângulo mínimo | Real | Não | Indica o ângulo mínimo que pode ser formado por vértices consecutivos de uma feição para que não seja considerado inválido.
-Flags | Camada vetorial | Sim | Camada na qual serão exibidos os flags do algoritmo e seu local.
-
-
-<p><img src="https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/imagens/7-provedor_de_algoritmos/alg2.png" alt="flags indicadas pelo processo Identificar ângulos fora de limites."></p><!--EndFragment-->
 </body>
 </html>
