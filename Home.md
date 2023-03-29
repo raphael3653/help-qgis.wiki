@@ -20,7 +20,7 @@ Flags do tipo ponto | Camada vetorial | Sim | Camada na qual serão exibidos os 
 
 <h4>Exemplos de uso : </h4>
 
-<h5>Modelagem EDGV213 na escalada de 1:50000
+<h5>Modelagem EDGV213 na escala de 1:50000
 <p>
 <ol>
       <li><b>Input contour layer &rarr; </b>rel_curva_nivel_l</span>
