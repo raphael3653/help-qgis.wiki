@@ -18,20 +18,11 @@ Camada de limite geográfico | Camada vetorial | Não | Camada a ser usada como 
 Flags do tipo linha | Camada vetorial | Sim | Camada na qual serão exibidos os flags do algoritmo do tipo linha e seu local.
 Flags do tipo ponto | Camada vetorial | Sim | Camada na qual serão exibidos os flags do algoritmo do tipo ponto e seu local.
 
-<h4>Exemplos de uso : </h4>
-
-<h5>Modelagem EDGV213 na escala de 1:50000
-<p>
-<ol>
-      <li><b>Input contour layer &rarr; </b>rel_curva_nivel_l</span>
-      <li><b>Campo de valor da cota &rarr; </b>cota</span>
-      <li><b>Tolerância &rarr; </b>20</span>
-      <li><b>Camada de limite geográfico &rarr; </b>aux_moldura_a</span>
-</ol>
 
 <h4>Exemplos de Flags : </h4>
 
-![teste]("C:\Users\ensino\Desktop\tutorial\identify-flag\identifyTerrainModelErrorsAlgorithm-point-exemple1-errado.png")
+![identifyTerrainModelErrorsAlgorithm](https://github.com/raphael3653/help-qgis/blob/main/tutorial/identify-flag-gif/identifyTerrainModelErrorsAlgorithm.gif)
+
 
 <!--EndFragment-->
 </body>
