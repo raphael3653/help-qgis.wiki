@@ -105,11 +105,22 @@ Flags do tipo ponto | Camada vetorial | Sim | Camada na qual serão exibidos os 
 
 Parâmetro | Tipo | Opcional | Descrição
 -- | -- | -- | --
-Camada de entrada | Camada vetorial | Não | amada a ser processada em busca de ângulos pequenos(polígonos ou linhas).
+Camada de entrada | Camada vetorial | Não | Camada a ser processada em busca de ângulos pequenos(polígonos ou linhas).
 Processar apenas feições selecionadas | Booleano | Não | Indica se o algoritmo deve ser executado apenas para as feições selecionadas da camada de entrada.
 Ângulo mínimo | Real | Não | Indica o ângulo mínimo que pode ser formado por vértices consecutivos de uma feição para que seja identificado.
 Ângulo máximo | Real | Não | Indica o ângulo máximo que pode ser formado por vértices consecutivos de uma feição para que seja identificado.
 Flags do tipo ponto | Camada vetorial | Sim | Camada na qual serão exibidos os flags do algoritmo do tipo ponto e seu local.
+
+<html><body>
+<!--StartFragment--><h3>Identificar ângulos fora de limites</h3><p>Este algoritmo permite identificar vértices de feições (polígonos ou linhas) que possuem ângulos com vértices consecutivos menores do que um limite preestabelecido (tolerância).</p>
+<p>Os parâmetros do processo são descritos na tabela abaixo, seguindo a ordem em que são apresentados na interface:</p>
+
+Parâmetro | Tipo | Opcional | Descrição
+-- | -- | -- | --
+Camada de entrada | Camada vetorial | Não | Camada a ser processada em busca de ângulos pequenos.
+Processar apenas feições selecionadas | Booleano | Não | Indica se o algoritmo deve ser executado apenas para as feições selecionadas da camada de entrada.
+Ângulo mínimo | Real | Não | Indica o ângulo mínimo que pode ser formado por vértices consecutivos de uma feição para não ser considerado inválido.
+Flags | Camada vetorial | Sim | Camada na qual serão exibidos os flags do algoritmo e seu local.
 
 
 <!--EndFragment-->
