@@ -19,7 +19,7 @@ Flags do tipo linha | Camada vetorial | Sim | Camada na qual serão exibidos os 
 Flags do tipo ponto | Camada vetorial | Sim | Camada na qual serão exibidos os flags do algoritmo do tipo ponto e seu local.
 
 
-<h4>Utilizando a ferramenta : </h4>
+Utilizando a ferramenta :
 
 ![identifyTerrainModelErrorsAlgorithm](https://github.com/raphael3653/help-qgis/blob/main/tutorial/identify-flag-gif/identifyTerrainModelErrorsAlgorithm.gif)
 
