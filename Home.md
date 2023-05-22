@@ -24,6 +24,61 @@ Flags do tipo ponto | Camada vetorial | Sim | Camada na qual serão exibidos os 
 ![identifyTerrainModelErrorsAlgorithm](https://github.com/raphael3653/help-qgis/blob/main/tutorial/identify-flag-gif/identifyTerrainModelErrorsAlgorithm.gif)
 
 
+<!--StartFragment--><h3>Aplicar regras espaciais</h3><p>Este algoritmo provê uma interface de modo que o usuário consiga verificar se uma coleção de camadas respeita um conjunto de regras espaciais (e.g. feições da Camada A intersecta 1 ou mais feições da Camada B). Neste algoritmo, pode-se verificar, por exemplo, se as camadas de um banco ET-EDGV seguem as regras de relacionamento espacial proposta pela ET-ADGV.</p><p><img src="https://chat.openai.com/gif_link_aqui" alt="Exemplo de funcionamento"></p><p>Os parâmetros do processo são descritos na tabela abaixo, seguindo a ordem em que são apresentados na interface:</p>
+
+Parâmetro | Tipo | Opcional | Descrição
+-- | -- | -- | --
+Spatial Rules Set | Real | Não | Tabela de criação de regras. Cada linha é uma regra espacial que será aplicada.
+Spatial Rules Set (Rule name) | Text | Não | Coluna que apresenta um nome amigável que representa a regra espacial aplicada. Não podem haver mais de uma regra com um mesmo nome.
+Spatial Rules Set (Layer A) | Camada vetorial | Não | Camada referência sob a qual será aplicado predicado espacial selecionado.
+Spatial Rules Set (Filter A) | Text | Sim | Filtro de feições aplicado na camada A, de modo a restringir as feições que serão utilizadas na regra espacial.
+Spatial Rules Set (Predicate) | Lista de opções | Não | Coluna que apresenta um nome amigável que representa a regra espacial aplicada.
+Spatial Rules Set (Layer B) | Text | Não | Camada que será relacionada à camada referência quando aplicado o predicado espacial selecionado (pode ser a mesma camada que A).
+Spatial Rules Set (Filter B) | Text | Sim | Filtro de feições aplicado na camada B, de modo a restringir as feições que serão utilizadas na regra espacial.
+Spatial Rules Set (Cardinality) | Text | Sim | Representa a multiplicade dos eventos observados ao se utilizar o predicado selecionado entre feições de A e B. Segue o padrão "Nmin..Nmax", onde "Nmin" é o número de mínimo de feições de B que se relacionam com uma feição de A, e "Nmax", o máximo de feições de B. Por default, é "1..", em que "" indica "qualquer valor" (e.g. leia-se 1 ou mais, neste caso).
+Point Flags | Camada Vetorial | Sim | Camada que receberá as flags de primitiva do tipo ponto observada por quaisquer das regras preenchidas.
+Linestring Flags | Camada Vetorial | Sim | Camada que receberá as flags de primitiva do tipo linha observada por quaisquer das regras preenchidas.
+Polygon Flags | Camada Vetorial | Sim | Camada que receberá as flags de primitiva do tipo polígono observada por quaisquer das regras preenchidas.
+
+
+<!--StartFragment--><h3>Aplicar regras de atributos</h3><p>Este algoritmo provê uma interface de modo que o usuário consiga verificar se uma camada respeita um conjunto de regras para o preenchimento correto de atributos ou conjunto de atributos.</p><h3>Criando as regras</h3><p><img src="https://chat.openai.com/gif_de_exemplo_criacao_regras.gif" alt="Exemplo de funcionamento - Criando as regras"></p><h3>Importando as regras</h3><p><img src="https://chat.openai.com/gif_de_exemplo_importacao_regras.gif" alt="Exemplo de funcionamento - Importando as regras"></p><p>Os parâmetros do processo são descritos na tabela abaixo, seguindo a ordem em que são apresentados na interface:</p>
+
+Parâmetro | Tipo | Opcional | Descrição
+-- | -- | -- | --
+Description | Texto | Não | Descrição da regra a ser aplicada ao atributo.
+Layer and field | Camada vetorial | Não | Camada referência sob a qual será aplicada a regra de atributo.
+Expression | Texto | Não | Expressão no formato QgsExpression que será aplicada ao atributo em questão.
+Error type | Lista de opções | Não | Tipo do erro a ser atribuído à feição no arquivo de flags.
+Color | Cor nomeada/notação HTML | Não | Cor que será aplicada ao atributo na tabela de atributos da camada em questão.
+Process only selected features | Booleano | Sim | Indica se o algoritmo deve ser executado apenas para as feições selecionadas da camada de entrada.
+Point Flags | Camada Vetorial | Sim | Camada que receberá as flags de primitiva do tipo ponto observada por quaisquer das regras preenchidas.
+Linestring Flags | Camada Vetorial | Sim | Camada que receberá as flags de primitiva do tipo linha observada por quaisquer das regras preenchidas.
+Polygon Flags | Camada Vetorial | Sim | Camada que receberá as flags de primitiva do tipo polígono observada por quaisquer das regras preenchidas.
+
+
+<!--StartFragment--><h3>Identifica ângulos Z entre feições</h2><p>Este algoritmo permite identificar feições com a primitiva geométrica tipo linha e polígono que possuem ângulos consecutivos (Z) menores que um valor mínimo especificado pelo usuário.</p>
+<p>Os parâmetros do processo são descritos na tabela abaixo, seguindo a ordem em que são apresentados na interface:</p>
+
+Parâmetro | Tipo | Opcional | Descrição
+-- | -- | -- | --
+Input | Lista de camadas vetoriais | Não | Camada de geometria tipo linha ou polígono a ser processada em busca de ângulos Z minimo.
+Processar apenas feições selecionadas | Booleano | Não | Indica se o algoritmo deve ser executado apenas para as feições selecionadas da camada de entrada.
+Ângulo mínimo | Camada vetorial | Sim | Indica a o Ângulo mínimo consecutivo considerado para ser identificado.
+Flags | Camada vetorial | Sim | Camada na qual serão exibidos os flags do algoritmo e seu local.
+
+<!--StartFragment--><h3>Identifica interseções entre curvas de nível e linhas de drenagem</h2><p>Este algoritmo permite identificar os pontos onde o trecho de drenagem intersecta uma mesma curva de nível, subindo e descendo a cota.</p>
+<p>Os parâmetros do processo são descritos na tabela abaixo, seguindo a ordem em que são apresentados na interface:</p>
+
+Parâmetro | Tipo | Opcional | Descrição
+-- | -- | -- | --
+Layer de trecho drenagem | Lista de camadas vetoriais | Não |  Camada vetorial de linhas representando uma rede de drenagem.
+Layer de curva de nível | Lista de camadas vetoriais | Não |   Camada vetorial de linhas representando as curvas de nível.
+Process is running inside model | Booleano | Não |  Indica se o algoritmo está sendo executado dentro de um model do QGIS.
+Flags | Camada vetorial | Sim | Camada na qual serão exibidos os flags do algoritmo e seu local.
+
+
+
+
 <!--EndFragment-->
 </body>
 </html>
