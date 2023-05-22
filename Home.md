@@ -99,7 +99,7 @@ Tolerância angular em graus decimais | Real | Não | Indica a diferença máxim
 Flags do tipo ponto | Camada vetorial | Sim | Camada na qual serão exibidos os flags do algoritmo do tipo ponto e seu local.
 
 <html><body>
-<!--StartFragment--><h2>Identificar ângulos em um intervalo inválido</h2>
+<!--StartFragment--><h3>Identificar ângulos em um intervalo inválido</h3>
 <p>Similar ao Identificar ângulos fora de limites, este processo identifica feições (polígonos ou linhas) que possuem vértices consecutivos que formam ângulos no intervalo especificado.</p>
 <p>Os parâmetros do processo são descritos na tabela abaixo, seguindo a ordem em que são apresentados na interface:</p>
 
