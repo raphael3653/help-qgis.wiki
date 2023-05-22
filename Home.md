@@ -66,7 +66,7 @@ Parâmetro | Tipo | Opcional | Descrição
 Input | Lista de camadas vetoriais | Não | Camada de geometria tipo linha ou polígono a ser processada em busca de ângulos Z minimo.
 Processar apenas feições selecionadas | Booleano | Não | Indica se o algoritmo deve ser executado apenas para as feições selecionadas da camada de entrada.
 Ângulo mínimo | Camada vetorial | Sim | Indica a o Ângulo mínimo consecutivo considerado para ser identificado.
-Flags | Camada vetorial | Sim | Camada na qual serão exibidos os flags do algoritmo e seu local.
+Flags do tipo ponto | Camada vetorial | Sim | Camada na qual serão exibidos os flags do algoritmo do tipo ponto e seu local.
 
 <!--StartFragment--><h3>Identifica interseções entre curvas de nível e linhas de drenagem</h2><p>Este algoritmo permite identificar os pontos onde o trecho de drenagem intersecta uma mesma curva de nível, subindo e descendo a cota.</p>
 <p>Os parâmetros do processo são descritos na tabela abaixo, seguindo a ordem em que são apresentados na interface:</p>
@@ -78,7 +78,19 @@ Layer de curva de nível | Lista de camadas vetoriais | Não |   Camada vetorial
 Process is running inside model | Booleano | Não |  Indica se o algoritmo está sendo executado dentro de um model do QGIS.
 Flags do tipo ponto | Camada vetorial | Sim | Camada na qual serão exibidos os flags do algoritmo do tipo ponto e seu local.
 
+<!--StartFragment--><h2>Identifica pequenos buracos
+</h2><p>Este algoritmo permite identifica buracos (anéis interiores) nos polígonos, cuja área é menor que o tamanho máximo especificado pelo usuário.</p>
+<p>Os parâmetros do processo são descritos na tabela abaixo, seguindo a ordem em que são apresentados na interface:</p>
 
+Parâmetro | Tipo | Opcional | Descrição
+-- | -- | -- | --
+Camada(s) de entrada | Camada vetorial | Não | Uma ou mais camadas do tipo polígono a serem utilizadas.
+Tolerância | Real | Não |  Tamanho máximo da feição a ser considerada burraco especificado pelo usuário.
+Flags do tipo área | Camada vetorial | Sim | Camada na qual serão exibidos os flags do algoritmo e seu local.
+
+<!--EndFragment-->
+</body>
+</html>
 
 
 <!--EndFragment-->
