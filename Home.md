@@ -74,7 +74,7 @@ Parâmetro | Tipo | Opcional | Descrição
 Layer de trecho drenagem | Lista de camadas vetoriais | Não |  Camada vetorial de linhas representando uma rede de drenagem.
 Layer de curva de nível | Lista de camadas vetoriais | Não |   Camada vetorial de linhas representando as curvas de nível.
 Process is running inside model | Booleano | Não |  Indica se o algoritmo está sendo executado dentro de um model do QGIS.
-Flags | Camada vetorial | Sim | Camada na qual serão exibidos os flags do algoritmo e seu local.
+Flags do tipo ponto | Camada vetorial | Sim | Camada na qual serão exibidos os flags do algoritmo do tipo ponto e seu local.
 
 
 
