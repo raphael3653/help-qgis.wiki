@@ -41,7 +41,8 @@ Linestring Flags | Camada Vetorial | Sim | Camada que receberá as flags de prim
 Polygon Flags | Camada Vetorial | Sim | Camada que receberá as flags de primitiva do tipo polígono observada por quaisquer das regras preenchidas.
 
 
-<!--StartFragment--><h3>Aplicar regras de atributos</h3><p>Este algoritmo provê uma interface de modo que o usuário consiga verificar se uma camada respeita um conjunto de regras para o preenchimento correto de atributos ou conjunto de atributos.</p><h3>Criando as regras</h3><p><img src="https://chat.openai.com/gif_de_exemplo_criacao_regras.gif" alt="Exemplo de funcionamento - Criando as regras"></p><h3>Importando as regras</h3><p><img src="https://chat.openai.com/gif_de_exemplo_importacao_regras.gif" alt="Exemplo de funcionamento - Importando as regras"></p><p>Os parâmetros do processo são descritos na tabela abaixo, seguindo a ordem em que são apresentados na interface:</p>
+<!--StartFragment--><h3>Aplicar regras de atributos</h3><p>Este algoritmo provê uma interface de modo que o usuário consiga verificar se uma camada respeita um conjunto de regras para o preenchimento correto de atributos ou conjunto de atributos.</p>
+<p>Os parâmetros do processo são descritos na tabela abaixo, seguindo a ordem em que são apresentados na interface:</p>
 
 Parâmetro | Tipo | Opcional | Descrição
 -- | -- | -- | --
