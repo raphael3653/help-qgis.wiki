@@ -131,6 +131,15 @@ Processar apenas feições selecionadas | Booleano | Não | Indica se o algoritm
 Ângulo mínimo | Real | Não | Indica o ângulo mínimo que pode ser formado por vértices consecutivos de uma feição para não ser considerado inválido.
 Flags | Camada vetorial | Sim | Camada na qual serão exibidos os flags do algoritmo e seu local.
 
+<!--StartFragment--><h3>Identificar buracos e sobreposições na camada de cobertura terrestre</h2><p>Este algoritmo tem como objetivo identificar feições (polígonos ou linhas) na camada de cobertura terrestre que possuam buracos ou sobreposições entre elas. Para isso, uma lista de camadas que compõem a cobertura terrestre é unificada, tratando-as como uma única camada chamada "camada de cobertura terrestre".</p><p>Os parâmetros do processo são os seguintes:</p>
+
+Parâmetro | Tipo | Opcional | Descrição
+-- | -- | -- | --
+Camadas do tipo polígono da CT | Lista de camadas vetoriais | Não | Camadas componentes da cobertura terrestre do tipo polígono a serem processadas em busca de buracos e sobreposições.
+Processar apenas feições selecionadas | Booleano | Não | Indica se o algoritmo deve ser executado apenas para as feições selecionadas da camada de entrada.
+Camada de referência | Camada vetorial | Sim | Camada que define os limites da região a ser analisada. Se especificada, apenas as feições que intersectam essa camada serão consideradas na análise.
+Flags | Camada vetorial | Sim | Camada na qual serão exibidos os flags do algoritmo e sua localização.
+
 <!--EndFragment-->
 </body>
 </html>
