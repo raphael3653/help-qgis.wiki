@@ -140,6 +140,14 @@ Processar apenas feições selecionadas | Booleano | Não | Indica se o algoritm
 Camada de referência | Camada vetorial | Sim | Camada que define os limites da região a ser analisada. Se especificada, apenas as feições que intersectam essa camada serão consideradas na análise.
 Flags | Camada vetorial | Sim | Camada na qual serão exibidos os flags do algoritmo e sua localização.
 
+<!--StartFragment--><h3>Identificar buracos na camada</h2><p>Este algoritmo tem como objetivo identificar feições de uma camada do tipo polígono que possuem buracos em sua composição.</p><p>Os parâmetros do processo são os seguintes:</p>
+
+Parâmetro | Tipo | Opcional | Descrição
+-- | -- | -- | --
+Camada de polígono de entrada | Camada vetorial | Não | Camada a ser processada em busca de buracos em suas feições.
+Processar apenas feições selecionadas | Booleano | Não | Indica se o algoritmo deve ser executado apenas para as feições selecionadas da camada de entrada.
+Flags | Camada vetorial | Sim | Camada na qual serão exibidos os flags do algoritmo e sua localização.
+
 <!--EndFragment-->
 </body>
 </html>
