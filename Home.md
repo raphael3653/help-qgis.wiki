@@ -179,6 +179,14 @@ Camada de entrada | Camada vetorial | Não | Camada a ser processada em busca de
 Processar apenas feições selecionadas | Booleano | Não | Indica se o algoritmo deve ser executado apenas para as feições selecionadas da camada de entrada.
 Flags | Camada vetorial | Sim | Camada na qual os flags do algoritmo e sua localização serão exibidos.
 
-</div></div></div><!--EndFragment-->
+<!--StartFragment--><h3>Identificar linhas duplicadas intercamadas</h3><p>Esse processo busca por linhas de mesma geometria, considerando todas as camadas selecionadas como uma única camada. Ou seja, geometrias idênticas em camadas diferentes serão identificadas como duplicadas.</p><p>Os parâmetros do processo são os seguintes:</p>
+
+Parâmetro | Tipo | Opcional | Descrição
+-- | -- | -- | --
+Camadas do tipo linha da cobertura terrestre | Lista de camadas vetoriais | Não | Camadas que serão processadas em busca de linhas duplicadas, considerando apenas a geometria das feições como se fossem uma única camada.
+Processar apenas feições selecionadas | Booleano | Não | Indica se o algoritmo deve ser executado apenas para as feições selecionadas das camadas de entrada.
+Flags | Camada vetorial | Sim | Camada na qual os flags do algoritmo e sua localização serão exibidos.
+
+<!--EndFragment-->
 </body>
 </html>
