@@ -280,4 +280,12 @@ Process only selected features | Booleano | Não | Indica se o algoritmo deve se
 Search radius | Real | Não | Distância máxima que define quando um vértice é considerado próximo o suficiente de uma aresta para ser considerado "dividido" pelas feições.
 
 
+<h3>Identificar Vértices Próximos a Bordas</h3><p>Esse algoritmo tem como objetivo identificar vértices de um mesmo polígono que estejam próximos a uma aresta do próprio polígono. Ele busca detectar situações em que o polígono "afina" demais, ou seja, possui vértices muito próximos às arestas, o que pode indicar problemas na geometria.</p><p>Os parâmetros necessários para executar o processo são os seguintes:</p>
+
+Parâmetro | Tipo | Opcional | Descrição
+-- | -- | -- | --
+Input layer | Camada vetorial | Não | Camada de linhas ou polígonos que terá os nós de suas feições avaliados.
+Process only selected features | Booleano | Não | Indica se serão processadas apenas as feições selecionadas da camada de entrada.
+Search radius | Real | Não | Distância máxima que define quando um vértice é considerado próximo o suficiente de uma aresta.
+Identify Vertex Near Edges Flags | Camada vetorial | Não | Camada vetorial que receberá as flags apontadas pelo algoritmo.
 
