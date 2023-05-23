@@ -262,4 +262,22 @@ Processar apenas feições selecionadas | Booleano | Não | Indica se o algoritm
 Flags | Camada vetorial | Sim | A camada na qual as flags do algoritmo e sua localização serão exibidas.
 
 
+<h3>Identificar Vértices Não Compartilhados em Bordas Compartilhadas</h3><p>Esse processo tem como objetivo identificar vértices não compartilhados em arestas compartilhadas entre feições. Ele verifica se feições que compartilham uma aresta (tanto na mesma camada quanto em camadas diferentes) também compartilham os vértices dessa aresta. Caso algum vértice não seja compartilhado por todas as feições que compartilham a aresta, flags são apontadas nos vértices correspondentes.</p><p>Os parâmetros necessários para executar o processo são os seguintes:</p>
+
+Parâmetro | Tipo | Opcional | Descrição
+-- | -- | -- | --
+Linestring Layers | Lista de camadas vetoriais | Sim | Camadas do tipo linha (linestring) que serão verificadas por vértices não compartilhados em interseções, incluindo feições de camadas distintas selecionadas.
+Polygon Layers | Lista de camadas vetoriais | Sim | Camadas do tipo polígono que serão verificadas por vértices não compartilhados em interseções, incluindo feições de camadas distintas selecionadas.
+Process only selected features | Booleano | Não | Indica se o algoritmo deve ser executado apenas para as feições selecionadas das camadas de entrada.
+
+<h3>Identificar Vértices Não Compartilhados em Interseções</h3><p>Esse algoritmo tem como objetivo identificar interseções entre feições, tanto na mesma camada quanto em camadas diferentes, que não possuem um vértice compartilhado por todas as feições envolvidas. Ele considera que cada interseção deve ter um vértice correspondente em cada feição que se intersecta.</p><p>Os parâmetros necessários para executar o processo são os seguintes:</p>
+
+Parâmetro | Tipo | Opcional | Descrição
+-- | -- | -- | --
+Linestring Layers | Lista de camadas vetoriais | Sim | Camadas do tipo linha (linestring) que serão verificadas por vértices não compartilhados em interseções, incluindo feições de camadas distintas selecionadas.
+Polygon Layers | Lista de camadas vetoriais | Sim | Camadas do tipo polígono que serão verificadas por vértices não compartilhados em interseções, incluindo feições de camadas distintas selecionadas.
+Process only selected features | Booleano | Não | Indica se o algoritmo deve ser executado apenas para as feições selecionadas das camadas de entrada.
+Search radius | Real | Não | Distância máxima que define quando um vértice é considerado próximo o suficiente de uma aresta para ser considerado "dividido" pelas feições.
+
+
 
