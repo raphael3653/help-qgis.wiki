@@ -171,6 +171,14 @@ Ignorar campos virtuais | Booleano | Não | Indica se o algoritmo deve levar em 
 Ignorar campos de chaves primárias | Booleano | Não | Indica se o algoritmo deve levar em consideração os atributos usados como chaves primárias (por exemplo, ID) gerados pelo usuário ao comparar as feições.
 Flags | Camada vetorial | Sim | Camada na qual os flags do algoritmo e sua localização serão exibidos.
 
-<!--EndFragment-->
+<h3>Identificar geometrias duplicadas</h3><p>Esse processo tem como objetivo identificar feições com geometrias idênticas, sem considerar o conjunto de atributos das feições.</p><p>Os parâmetros do processo são os seguintes:</p>
+
+Parâmetro | Tipo | Opcional | Descrição
+-- | -- | -- | --
+Camada de entrada | Camada vetorial | Não | Camada a ser processada em busca de geometrias duplicadas.
+Processar apenas feições selecionadas | Booleano | Não | Indica se o algoritmo deve ser executado apenas para as feições selecionadas da camada de entrada.
+Flags | Camada vetorial | Sim | Camada na qual os flags do algoritmo e sua localização serão exibidos.
+
+</div></div></div><!--EndFragment-->
 </body>
 </html>
