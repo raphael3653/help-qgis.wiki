@@ -244,3 +244,22 @@ Ignorar pontas soltas em linhas não segmentadas | Booleano | Não | Indica se o
 Ignorar raio de busca na própria camada | Booleano | Não | Indica se o algoritmo deve ignorar as linhas próximas na mesma camada.
 Flags | Camada vetorial | Sim | A camada na qual as flags do algoritmo e sua localização serão exibidas.
 
+
+<h3>Identificar pontos duplicados intercamadas</h3><p>Esse processo busca por pontos de mesma geometria em diferentes camadas, considerando apenas a geometria das feições e ignorando a tupla de atributos. Os parâmetros necessários para executar o processo são os seguintes:</p>
+
+Parâmetro | Tipo | Opcional | Descrição
+-- | -- | -- | --
+Camadas do tipo ponto | Lista de camadas vetoriais | Não | Camadas que serão processadas em busca de pontos duplicados, considerando apenas a geometria das feições, como se fossem uma camada única.
+Processar apenas feições selecionadas | Booleano | Não | Indica se o algoritmo deve ser executado apenas para as feições selecionadas das camadas de entrada.
+Flags | Camada vetorial | Sim | A camada na qual as flags do algoritmo e sua localização serão exibidas.
+
+<h3>Identificar sobreposições</h3><p>Esse processo identifica feições de camadas do tipo polígono que se sobrepõem a outras feições dentro da mesma camada. Os parâmetros necessários para executar o processo são os seguintes:</p>
+
+Parâmetro | Tipo | Opcional | Descrição
+-- | -- | -- | --
+Camada de polígonos de entrada | Camada vetorial | Não | A camada que será processada em busca de sobreposições entre suas feições.
+Processar apenas feições selecionadas | Booleano | Não | Indica se o algoritmo deve ser executado apenas para as feições selecionadas da camada de entrada.
+Flags | Camada vetorial | Sim | A camada na qual as flags do algoritmo e sua localização serão exibidas.
+
+
+
