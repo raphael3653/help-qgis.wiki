@@ -131,7 +131,7 @@ Processar apenas feições selecionadas | Booleano | Não | Indica se o algoritm
 Ângulo mínimo | Real | Não | Indica o ângulo mínimo que pode ser formado por vértices consecutivos de uma feição para não ser considerado inválido.
 Flags | Camada vetorial | Sim | Camada na qual serão exibidos os flags do algoritmo e seu local.
 
-<!--StartFragment--><h3>Identificar buracos e sobreposições na camada de cobertura terrestre</h2><p>Este algoritmo tem como objetivo identificar feições (polígonos ou linhas) na camada de cobertura terrestre que possuam buracos ou sobreposições entre elas. Para isso, uma lista de camadas que compõem a cobertura terrestre é unificada, tratando-as como uma única camada chamada "camada de cobertura terrestre".</p><p>Os parâmetros do processo são os seguintes:</p>
+<!--StartFragment--><h3>Identificar buracos e sobreposições na camada de cobertura terrestre</h3><p>Este algoritmo tem como objetivo identificar feições (polígonos ou linhas) na camada de cobertura terrestre que possuam buracos ou sobreposições entre elas. Para isso, uma lista de camadas que compõem a cobertura terrestre é unificada, tratando-as como uma única camada chamada "camada de cobertura terrestre".</p><p>Os parâmetros do processo são os seguintes:</p>
 
 Parâmetro | Tipo | Opcional | Descrição
 -- | -- | -- | --
@@ -140,13 +140,36 @@ Processar apenas feições selecionadas | Booleano | Não | Indica se o algoritm
 Camada de referência | Camada vetorial | Sim | Camada que define os limites da região a ser analisada. Se especificada, apenas as feições que intersectam essa camada serão consideradas na análise.
 Flags | Camada vetorial | Sim | Camada na qual serão exibidos os flags do algoritmo e sua localização.
 
-<!--StartFragment--><h3>Identificar buracos na camada</h2><p>Este algoritmo tem como objetivo identificar feições de uma camada do tipo polígono que possuem buracos em sua composição.</p><p>Os parâmetros do processo são os seguintes:</p>
+<!--StartFragment--><h3>Identificar buracos na camada</h3><p>Este algoritmo tem como objetivo identificar feições de uma camada do tipo polígono que possuem buracos em sua composição.</p><p>Os parâmetros do processo são os seguintes:</p>
 
 Parâmetro | Tipo | Opcional | Descrição
 -- | -- | -- | --
 Camada de polígono de entrada | Camada vetorial | Não | Camada a ser processada em busca de buracos em suas feições.
 Processar apenas feições selecionadas | Booleano | Não | Indica se o algoritmo deve ser executado apenas para as feições selecionadas da camada de entrada.
 Flags | Camada vetorial | Sim | Camada na qual serão exibidos os flags do algoritmo e sua localização.
+
+
+<!--StartFragment--><h3>Identificar e consertar geometrias inválidas</h3><p>Este algoritmo tem como objetivo identificar e, opcionalmente, consertar feições que possuem geometrias inválidas, como autointerseção, geometria vazia, nós sobrepostos/duplicados, entre outros.</p><p>Os parâmetros do processo são os seguintes:</p>
+
+Parâmetro | Tipo | Opcional | Descrição
+-- | -- | -- | --
+Camada de entrada | Camada vetorial | Não | Camada a ser processada em busca de geometrias inválidas.
+Processar apenas feições selecionadas | Booleano | Não | Indica se o algoritmo deve ser executado apenas para as feições selecionadas da camada de entrada.
+Ignorar flags no início/fim de linhas fechadas | Booleano | Não | Indica se o algoritmo deve ignorar flags no início/fim de linhas fechadas. Essa opção é útil para evitar falsos positivos em casos onde linhas fechadas possuem flags no início/fim.
+Consertar geometrias da camada de entrada | Booleano | Não | Indica se o algoritmo deve ser executado em modo de correção ou se deve apenas indicar as geometrias inválidas presentes.
+Flags | Camada vetorial | Sim | Camada na qual serão exibidos os flags do algoritmo e sua localização.
+
+
+<!--StartFragment--><h3>Identificar feições duplicadas</h3><p>Esse processo tem como objetivo identificar feições que possuem o mesmo conjunto de atributos e geometrias idênticas.</p><p>Os parâmetros do processo são os seguintes:</p>
+
+Parâmetro | Tipo | Opcional | Descrição
+-- | -- | -- | --
+Camada de entrada | Camada vetorial | Não | Camada a ser processada em busca de feições duplicadas.
+Processar apenas feições selecionadas | Booleano | Não | Indica se o algoritmo deve ser executado apenas para as feições selecionadas da camada de entrada.
+Campos a ignorar | Lista de atributos | Sim | Atributos que devem ser ignorados pelo algoritmo ao comparar as feições. Isso significa que se duas feições possuírem os mesmos valores nesses atributos ignorados, elas não serão consideradas duplicadas.
+Ignorar campos virtuais | Booleano | Não | Indica se o algoritmo deve levar em consideração os atributos virtuais gerados pelo usuário ao comparar as feições.
+Ignorar campos de chaves primárias | Booleano | Não | Indica se o algoritmo deve levar em consideração os atributos usados como chaves primárias (por exemplo, ID) gerados pelo usuário ao comparar as feições.
+Flags | Camada vetorial | Sim | Camada na qual os flags do algoritmo e sua localização serão exibidos.
 
 <!--EndFragment-->
 </body>
