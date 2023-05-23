@@ -187,6 +187,60 @@ Camadas do tipo linha da cobertura terrestre | Lista de camadas vetoriais | Não
 Processar apenas feições selecionadas | Booleano | Não | Indica se o algoritmo deve ser executado apenas para as feições selecionadas das camadas de entrada.
 Flags | Camada vetorial | Sim | Camada na qual os flags do algoritmo e sua localização serão exibidos.
 
-<!--EndFragment-->
-</body>
-</html>
+<h3>Identificar linhas pequenas</h3><p>Esse processo tem como objetivo identificar feições de primitiva do tipo linha que possuem comprimentos menores do que uma tolerância predefinida.</p><p>Os parâmetros do processo são os seguintes:</p>
+
+Parâmetro | Tipo | Opcional | Descrição
+-- | -- | -- | --
+Camada de entrada | Camada vetorial | Não | A camada que será processada em busca de linhas pequenas.
+Processar apenas feições selecionadas | Booleano | Não | Indica se o algoritmo deve ser executado apenas para as feições selecionadas da camada de entrada.
+Tolerância de comprimento de linha | Real | Não | O comprimento mínimo que uma linha pode ter para não ser considerada pequena.
+Flags | Camada vetorial | Sim | A camada onde os flags do algoritmo e sua localização serão exibidos.
+
+
+<h3>Identificar polígonos alongados</h3><p>Esse processo tem como objetivo buscar por polígonos cuja proporção entre área e perímetro seja menor do que uma determinada proporção pré-definida. O objetivo é identificar polígonos que sejam considerados muito alongados.</p><p>Ao executar o processo, os seguintes parâmetros devem ser fornecidos:</p>
+
+Parâmetro | Tipo | Opcional | Descrição
+-- | -- | -- | --
+Polígonos a serem verificados | Lista de camadas vetoriais | Não | As camadas que serão processadas em busca de polígonos considerados alongados.
+Processar apenas feições selecionadas | Booleano | Não | Indica se o algoritmo deve ser executado apenas para as feições selecionadas das camadas de entrada.
+Ignorar geometrias vazias e inválidas | Booleano | Não | Indica se o algoritmo deve desconsiderar feições cuja geometria seja inválida ou vazia. Se houver uma feição inválida ou vazia e esse parâmetro estiver desativado, o algoritmo será encerrado com erro.
+Tolerância para a razão área-perímetro | Real | Não | O valor mínimo tolerável para a razão entre a área e o perímetro de uma feição, de modo que a feição seja considerada "OK". Se a razão for menor do que esse valor, o polígono será marcado como uma flag.
+Identificar polígonos alongados flags | Camada vetorial | Sim | A camada na qual as flags do algoritmo e sua localização serão exibidas.
+
+
+
+
+<h3>Identificar polígonos duplicados intercamadas</h3><p>Esse processo tem como objetivo buscar por polígonos de mesma geometria, ignorando a tupla de atributos das feições. Isso significa que ele considerará todas as camadas selecionadas como uma única camada, identificando geometrias iguais de camadas diferentes como flags.</p><p>Ao executar o processo, os seguintes parâmetros devem ser fornecidos:</p>
+
+Parâmetro | Tipo | Opcional | Descrição
+-- | -- | -- | --
+Camadas do tipo polígono da cobertura terrestre | Lista de camadas vetoriais | Não | As camadas que serão processadas em busca de polígonos duplicados, considerando apenas a geometria das feições como se fossem uma camada única.
+Processar apenas feições selecionadas | Booleano | Não | Indica se o algoritmo deve ser executado apenas para as feições selecionadas das camadas de entrada.
+Flags | Camada vetorial | Sim | A camada na qual as flags do algoritmo e sua localização serão exibidas.
+
+
+
+
+<h3>Identificar polígonos pequenos</h3><p>Esse processo tem como objetivo identificar feições de primitiva do tipo polígono com áreas menores que uma determinada tolerância. Ele verifica a camada de entrada em busca de polígonos pequenos e marca essas feições com uma flag na camada de flags especificada.</p><p>Ao executar o processo, os seguintes parâmetros devem ser fornecidos:</p>
+
+Parâmetro | Tipo | Opcional | Descrição
+-- | -- | -- | --
+Camada de entrada | Camada vetorial | Não | A camada que será processada em busca de polígonos pequenos.
+Processar apenas feições selecionadas | Booleano | Não | Indica se o algoritmo deve ser executado apenas para as feições selecionadas da camada de entrada.
+Tolerância de área | Real | Não | A área mínima que um polígono pode ter para não ser considerado pequeno.
+Flags | Camada vetorial | Sim | A camada na qual as flags do algoritmo e sua localização serão exibidas.
+
+
+<h3>Identificar pontas soltas</h3><p>Esse processo tem como objetivo identificar as extremidades de feições de primitiva do tipo linha que estão a uma distância menor de outra feição à qual deveriam estar conectadas. Ele verifica a camada de entrada em busca de linhas desconectadas e marca as pontas soltas com uma flag na camada de flags especificada.</p><p>Ao executar o processo, os seguintes parâmetros devem ser fornecidos:</p>
+
+Parâmetro | Tipo | Opcional | Descrição
+-- | -- | -- | --
+Camada de entrada | Camada vetorial | Não | A camada que será processada em busca de linhas desconectadas.
+Processar apenas feições selecionadas | Booleano | Não | Indica se o algoritmo deve ser executado apenas para as feições selecionadas da camada de entrada.
+Raio de busca | Real | Não | A distância mínima entre duas feições para que não sejam consideradas desconectadas (ponta solta).
+Camada de filtro do tipo linha | Lista de camadas vetoriais | Sim | Camadas do tipo linha a serem adicionadas à regra de verificação de proximidade ao buscar feições próximas àquelas que estão sendo analisadas.
+Camada de filtro do tipo polígono | Lista de camadas vetoriais | Sim | Camadas do tipo polígono a serem adicionadas à regra de verificação de proximidade ao buscar feições próximas àquelas que estão sendo analisadas.
+Ignorar pontas soltas em linhas não segmentadas | Booleano | Não | Indica se o algoritmo deve ignorar as extremidades de linhas que tocam um segmento de reta sem haver ponto de interseção.
+Ignorar raio de busca na própria camada | Booleano | Não | Indica se o algoritmo deve ignorar as linhas próximas na mesma camada.
+Flags | Camada vetorial | Sim | A camada na qual as flags do algoritmo e sua localização serão exibidas.
+
