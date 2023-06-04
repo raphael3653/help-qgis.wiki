@@ -269,6 +269,7 @@ Parâmetro | Tipo | Opcional | Descrição
 Linestring Layers | Lista de camadas vetoriais | Sim | Camadas do tipo linha (linestring) que serão verificadas por vértices não compartilhados em interseções, incluindo feições de camadas distintas selecionadas.
 Polygon Layers | Lista de camadas vetoriais | Sim | Camadas do tipo polígono que serão verificadas por vértices não compartilhados em interseções, incluindo feições de camadas distintas selecionadas.
 Process only selected features | Booleano | Não | Indica se o algoritmo deve ser executado apenas para as feições selecionadas das camadas de entrada.
+Flags | Camada vetorial | Sim | A camada na qual as flags do algoritmo e sua localização serão exibidas.
 
 <h3>Identificar Vértices Não Compartilhados em Interseções</h3><p>Esse algoritmo tem como objetivo identificar interseções entre feições, tanto na mesma camada quanto em camadas diferentes, que não possuem um vértice compartilhado por todas as feições envolvidas. Ele considera que cada interseção deve ter um vértice correspondente em cada feição que se intersecta.</p><p>Os parâmetros necessários para executar o processo são os seguintes:</p>
 
@@ -278,7 +279,7 @@ Linestring Layers | Lista de camadas vetoriais | Sim | Camadas do tipo linha (li
 Polygon Layers | Lista de camadas vetoriais | Sim | Camadas do tipo polígono que serão verificadas por vértices não compartilhados em interseções, incluindo feições de camadas distintas selecionadas.
 Process only selected features | Booleano | Não | Indica se o algoritmo deve ser executado apenas para as feições selecionadas das camadas de entrada.
 Search radius | Real | Não | Distância máxima que define quando um vértice é considerado próximo o suficiente de uma aresta para ser considerado "dividido" pelas feições.
-
+Flags | Camada vetorial | Sim | A camada na qual as flags do algoritmo e sua localização serão exibidas.
 
 <h3>Identificar Vértices Próximos a Bordas</h3><p>Esse algoritmo tem como objetivo identificar vértices de um mesmo polígono que estejam próximos a uma aresta do próprio polígono. Ele busca detectar situações em que o polígono "afina" demais, ou seja, possui vértices muito próximos às arestas, o que pode indicar problemas na geometria.</p><p>Os parâmetros necessários para executar o processo são os seguintes:</p>
 
@@ -288,4 +289,43 @@ Input layer | Camada vetorial | Não | Camada de linhas ou polígonos que terá 
 Process only selected features | Booleano | Não | Indica se serão processadas apenas as feições selecionadas da camada de entrada.
 Search radius | Real | Não | Distância máxima que define quando um vértice é considerado próximo o suficiente de uma aresta.
 Identify Vertex Near Edges Flags | Camada vetorial | Não | Camada vetorial que receberá as flags apontadas pelo algoritmo.
+
+
+<h3>Identify Drainage Angle Issues</h3><p>Este algoritmo tem como objetivo identificar possíveis problemas nos ângulos de drenagem em pontos de confluência, sendo capaz de detectar pontos onde o ângulo de drenagem está incorreto.</p><p>Os parâmetros necessários para executar o processo são os seguintes:</p>
+
+Parâmetro | Tipo | Opcional | Descrição
+-- | -- | -- | --
+Input | Camada vetorial | Não | Camada vetorial dos segmentos de drenagem a serem processados.
+Identify Drainage Angle Issues Flags | Camada vetorial | Não | A camada na qual as flags do algoritmo e sua localização serão exibidas.
+
+<h3>Identify Drainage Flow Issues</h3><p>Este algoritmo tem como objetivo identificar pontos que possam ter problemas de fluxo de drenagem, como sentidos diferentes.</p><p>Os parâmetros necessários para executar o processo são os seguintes:</p>
+
+Parâmetro | Tipo | Opcional | Descrição
+-- | -- | -- | --
+Input | Camada vetorial | Não | Camada vetorial dos segmentos de drenagem a serem processados.
+Identify Drainage Flow Issues Flags | Camada vetorial | Não | A camada na qual as flags do algoritmo e sua localização serão exibidas.
+
+<h3>Identify Drainage Loops</h3><p>Este algoritmo tem como objetivo identificar loops em uma camada vetorial, onde um loop é definido como um vetor que se conecta novamente em si mesmo após algum percurso.</p><p>Os parâmetros necessários para executar o processo são os seguintes:</p>
+
+Parâmetro | Tipo | Opcional | Descrição
+-- | -- | -- | --
+Input | Camada vetorial | Não | Camada vetorial dos segmentos de drenagem a serem processados.
+Build local cache of the input layer | Booleano | Não | Permite que a camada de entrada seja armazenada localmente.
+Identify Drainage Loops Flags | Camada vetorial | Não | A camada na qual as flags do algoritmo e sua localização serão exibidas.
+
+<h3>Identify Duplicated Vertexes</h3><p>Este algoritmo tem como objetivo identificar vértices duplicados em camadas vetoriais do tipo polígono ou linha.</p><p>Os parâmetros necessários para executar o processo são os seguintes:</p>
+
+Parâmetro | Tipo | Opcional | Descrição
+-- | -- | -- | --
+Input Layer| Camada vetorial | Não | Camada vetorial do tipo linha ou polígono a ser processada.
+Identify Duplicated Vertexes Flags | Camada vetorial | Não | A camada na qual as flags do algoritmo e sua localização serão exibidas.
+
+<h3>Identify Geometries With Large Vertex Density</h3><p>Este algoritmo tem como objetivo identificar geometrias com alta densidade de vértices.</p><p>Os parâmetros necessários para executar o processo são os seguintes:</p>
+
+Parâmetro | Tipo | Opcional | Descrição
+-- | -- | -- | --
+Input Layer| Camada vetorial | Não | Camadas a serem processadas em busca de vértices próximos.
+Processar apenas feições selecionadas | Booleano | Não | Indica se o algoritmo deve ser executado apenas para as feições selecionadas da camada de entrada.
+Search Radius| Real | Não | Distância utilizada para determinar a densidade dos vértices.
+Identify Geometries With Large Vertex Density Flags | Camada vetorial | Não | A camada na qual as flags do algoritmo e sua localização serão exibidas.
 
