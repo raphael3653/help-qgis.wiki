@@ -329,3 +329,65 @@ Processar apenas feições selecionadas | Booleano | Não | Indica se o algoritm
 Search Radius| Real | Não | Distância utilizada para determinar a densidade dos vértices.
 Identify Geometries With Large Vertex Density Flags | Camada vetorial | Não | A camada na qual as flags do algoritmo e sua localização serão exibidas.
 
+<h3>Identify Multipart Geometries</h3><p>Este algoritmo tem como objetivo identificar geometrias multipartes(agregações ou composições de várias partes geométricas menores) em uma camada vetorial.</p><p>Os parâmetros necessários para executar o processo são os seguintes:</p>
+
+Parâmetro | Tipo | Opcional | Descrição
+-- | -- | -- | --
+Input Layer| Camada vetorial | Não | CCamada de entrada que contém as geometrias a serem verificadas.
+Processar apenas feições selecionadas | Booleano | Não | Indica se o algoritmo deve ser executado apenas para as feições selecionadas da camada de entrada.
+Identify Multipart Geometries Flags | Camada vetorial | Não | A camada na qual as flags do algoritmo e sua localização serão exibidas.
+
+<h3>Identify Network's Geometry Construction Issues</h3><p>Este algoritmo tem como objetivo identificar seguimentos de linhas em uma rede que possuem pontas soltas, linhas nao segmentadas e linhas desconectadas da rede.</p><p>Os parâmetros necessários para executar o processo são os seguintes:</p>
+
+Parâmetro | Tipo | Opcional | Descrição
+-- | -- | -- | --
+Input layer | Camada vetorial | Não | Camadas do tipo linha a serem processadas em busca de identificar os erros em comparação com os filtros.
+Input is a boundary layer | Booleano | Sim | Cria os limites da camada de entrada quando forem usados os filtros opcionais e o parâmetro Geographic Boundary.
+Processar apenas feições selecionadas | Booleano | Não | Indica se o algoritmo deve ser executado apenas para as feições selecionadas da camada de entrada.
+Search radius | Real | Não | Define a distância que os segmentos de linhas devem estar conectados. Se a camada estiver no sistema de coordenadas geográficas, a unidade de medida será em graus decimais, onde 0.00001 graus decimais ≅ 1 metro.
+Linestring Filter Layer | Camada vetorial | Sim | Camada opcional do tipo linha para filtragem em comparação com a camada de entrada.
+Polygon Filter Layer | Camada vetorial | Sim | Camada opcional do tipo polígono para filtragem em comparação com a camada de entrada.
+Ignore dangle on unsegmented lines | Booleano | Sim | Define se as linhas não segmentadas devem ser ignoradas.
+Geographic Boundary | Camada vetorial | Sim | Fronteira geográfica da região (moldura) que servirá como limite.
+Identify Network's Geometry Construction Issues Flags | Camada vetorial | Não | A camada na qual as flags do algoritmo e sua localização serão exibidas.
+
+<h3>Identify Polygon Undershoots</h3><p>Este algoritmo tem como objetivo identificar os vértices dos polígonos que estão próximos à camada de referência.
+</p><p>Os parâmetros necessários para executar o processo são os seguintes:</p>
+
+Parâmetro | Tipo | Opcional | Descrição
+-- | -- | -- | --
+Input | Camada vetorial | Não | Camada de geometria do tipo polígono a ser processada em busca de vértices próximos à camada de referência.
+Processar apenas feições selecionadas | Booleano | Não | Indica se o algoritmo deve ser executado apenas para as feições selecionadas da camada de entrada.
+Reference Polygons | Camada vetorial | Não | Camada do tipo polígono que será usada como referência.
+Processar apenas feições selecionadas | Booleano | Não | Indica se o algoritmo deve ser executado apenas para as feições selecionadas da camada de reference polygons.
+Search radius | Real | Não | Raio de busca para considerar vértices próximo a camada de referência.
+Identify Polygon Undershoots Flags | Camada vetorial | Não | A camada na qual as flags do algoritmo e sua localização serão exibidas.
+
+<h3>Identify Small First Order Dangles</h3><p>Este algoritmo tem como objetivo identificar seguimentos de linhas em uma rede, onde o seguimento é um trecho de linha que não está conectado a nenhum outro trecho.
+</p><p>Os parâmetros necessários para executar o processo são os seguintes:</p>
+
+Parâmetro | Tipo | Opcional | Descrição
+-- | -- | -- | --
+Input Layer | Camada vetorial | Não | Camadas do tipo linha a serem processadas em busca de identificar segmentos de linhas não conectados a nenhum outro trecho.
+Processar apenas feições selecionadas | Booleano | Não | Indica se o algoritmo deve ser executado apenas para as feições selecionadas da camada de entrada.
+Minimum size | Real | Sim | Parâmetro onde se define o tamanho mínimo dos segmentos de linhas que serão identificados.
+Search radius | Real | Não | Parâmetro onde se define a distância que os segmentos de linhas estão em relação a onde deveriam estar conectados. Onde 0.00001 graus decimais ≅ 1 metro.
+Linestring Filter Layers | Camada vetorial | Sim | Camada opcional do tipo linha para filtragem em comparação com a camada de entrada.
+Polygon Filter Layers | Camada vetorial | Sim | Camada opcional do tipo polígono para filtragem em comparação com a camada de entrada.
+Geographic Boundary | Camada vetorial | Sim | Fronteira geográfica da região (moldura) que servirá como limite.
+Identify Small First Order Dangles Flags | Camada vetorial | Não | A camada na qual as flags do algoritmo e sua localização serão exibidas.
+
+<h3>Identify Unmerged Lines With Same Attribute Set</h3><p>Este algoritmo tem como objetivo Identificar linhas que possuam os mesmos atributos em comum, permitindo que elas sejam mescladas em uma única linha.
+</p><p>Os parâmetros necessários para executar o processo são os seguintes:</p>
+
+Parâmetro | Tipo | Opcional | Descrição
+-- | -- | -- | --
+Input Layer | Camada vetorial | Não | Camada a ser processada em busca de polígonos pequenos.
+Processar apenas feições selecionadas | Booleano | Não | Indica se o algoritmo deve ser executado apenas para as feições selecionadas da camada de entrada.
+Fields to ignore | Lista de campos | Sim | Parâmetro onde podem ser selecionados atributos a serem ignorados no processamento.
+Ignore virtual fields | Booleano | Sim | Ignora campos dinamicamente existentes na tabela de atributos.
+Ignore primary key fields | Booleano | Sim | Ignorar campos de chave primária.
+Point Filter Layers | Camada vetorial | Sim | Filtra camadas do tipo ponto que estão conectados às feições selecionadas para evitar a identificação.
+Line Filter Layers | Camada vetorial | Sim | Filtra camadas do tipo linha que estão conectados às feições selecionadas para evitar a identificação.
+Identify Unmerged Lines With Same Attribute Set Flags | Camada vetorial | Não | A camada na qual as flags do algoritmo e sua localização serão exibidas.
+
