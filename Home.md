@@ -391,3 +391,27 @@ Point Filter Layers | Camada vetorial | Sim | Filtra camadas do tipo ponto que e
 Line Filter Layers | Camada vetorial | Sim | Filtra camadas do tipo linha que estão conectados às feições selecionadas para evitar a identificação.
 Identify Unmerged Lines With Same Attribute Set Flags | Camada vetorial | Não | A camada na qual as flags do algoritmo e sua localização serão exibidas.
 
+
+<h3>Verifica a sobreposição de curvas de nível</h3><p>Este algoritmo tem como objetivo identificar curvas de nível que estão sobrepostas.
+</p><p>Os parâmetros necessários para executar o processo são os seguintes:</p>
+
+Parâmetro | Tipo | Opcional | Descrição
+-- | -- | -- | --
+Selecionar | Camada vetorial | Não | Camada de curva de nível a ser processada.
+Layer com curva de nível | String | Não | Atributo da camada que contém os valores das cotas das curvas de nível.
+Atributo que informa a depressão | String | Não | Atributo da camada que indica o tipo de curva de nível (se é uma depressão).
+Equidistância | Real | Não | Equidistância entre as curvas de nível em metros.
+Process is running inside model | Booleano | Sim | Um parâmetro que indica se o algoritmo está sendo executado dentro de um modelo do QGIS.
+Flags | Camada vetorial | Não | A camada na qual as flags do algoritmo e sua localização serão exibidas.
+
+<h3>Verifica o UUID das feições</h3><p>Este algoritmo tem como objetivo identificar e consertar atributos das camadas que contém uuid inválido.
+</p><p>Os parâmetros necessários para executar o processo são os seguintes:</p>
+
+Parâmetro | Tipo | Opcional | Descrição
+-- | -- | -- | --
+Camada(s) de entrada | Camada vetorial | Não | Camada(s) a ser(em) processada(s) em busca de UUID inválido.
+Nome do atributo | String | Não | Nome do atributo a ser verificado.
+Consertar? | Booleano | Sim | Conserta automaticamente o atributo da camada.
+Compare only within same layer | Booleano | Sim | Compara o atributo apenas dentro da mesma camada.
+Flags | Camada vetorial | Não | A camada na qual as flags do algoritmo e sua localização serão exibidas.
+
