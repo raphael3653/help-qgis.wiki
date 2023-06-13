@@ -20,7 +20,6 @@ Flags do tipo ponto | Camada vetorial | Sim | Camada na qual serão exibidos os 
 
 
 Utilizando a ferramenta:
-
 ![identifyTerrainModelErrorsAlgorithm](https://github.com/raphael3653/help-qgis/blob/main/tutorial/identify-flag-gif/identifyTerrainModelErrorsAlgorithm.gif)
 
 
@@ -90,6 +89,9 @@ Parâmetro | Tipo | Opcional | Descrição
 Camada(s) de entrada | Camada vetorial | Não | Uma ou mais camadas do tipo polígono a serem utilizadas.
 Tolerância | Real | Não |  Tamanho máximo da feição a ser considerada burraco especificado pelo usuário.
 Flags do tipo área | Camada vetorial | Sim | Camada na qual serão exibidos os flags do algoritmo e seu local.
+
+Utilizando a ferramenta:
+![identifysmallholes](https://github.com/raphael3653/help-qgis/blob/main/tutorial/identify-flag-gif/identifysmallholes.gif)
 
 
 <!--StartFragment--><h3>Identificar Ângulos de Construção Incorretos</h3><p>Este algoritmo permite identificar vértices de linhas ou polígonos cujos ângulos estão próximos (dentro da tolerância) de 90º, porém, não foram construídos como tal, apontando erro na construção.</p><p>Os parâmetros do processo são descritos na tabela abaixo, seguindo a ordem em que são apresentados na interface:</p>
@@ -203,6 +205,9 @@ Processar apenas feições selecionadas | Booleano | Não | Indica se o algoritm
 Tolerância de comprimento de linha | Real | Não | O comprimento mínimo que uma linha pode ter para não ser considerada pequena.
 Flags | Camada vetorial | Sim | A camada onde os flags do algoritmo e sua localização serão exibidos.
 
+Utilizando a ferramenta:
+![identifysmalllines](https://github.com/raphael3653/help-qgis/blob/main/tutorial/identify-flag-gif/identifysmalllines.gif)
+
 
 <h3>Identificar polígonos alongados</h3><p>Esse processo tem como objetivo buscar por polígonos cuja proporção entre área e perímetro seja menor do que uma determinada proporção pré-definida. O objetivo é identificar polígonos que sejam considerados muito alongados.</p><p>Ao executar o processo, os seguintes parâmetros devem ser fornecidos:</p>
 
@@ -240,6 +245,9 @@ Processar apenas feições selecionadas | Booleano | Não | Indica se o algoritm
 Tolerância de área | Real | Não | A área mínima que um polígono pode ter para não ser considerado pequeno.
 Flags | Camada vetorial | Sim | A camada na qual as flags do algoritmo e sua localização serão exibidas.
 
+Utilizando a ferramenta:
+![identifysmallpolygons](https://github.com/raphael3653/help-qgis/blob/main/tutorial/identify-flag-gif/identifysmallpolygons.gif)
+
 
 <h3>Identificar pontas soltas</h3><p>Esse processo tem como objetivo identificar as extremidades de feições de primitiva do tipo linha que estão a uma distância menor de outra feição à qual deveriam estar conectadas. Ele verifica a camada de entrada em busca de linhas desconectadas e marca as pontas soltas com uma flag na camada de flags especificada.</p><p>Ao executar o processo, os seguintes parâmetros devem ser fornecidos:</p>
 
@@ -253,6 +261,9 @@ Camada de filtro do tipo polígono | Lista de camadas vetoriais | Sim | Camadas 
 Ignorar pontas soltas em linhas não segmentadas | Booleano | Não | Indica se o algoritmo deve ignorar as extremidades de linhas que tocam um segmento de reta sem haver ponto de interseção.
 Ignorar raio de busca na própria camada | Booleano | Não | Indica se o algoritmo deve ignorar as linhas próximas na mesma camada.
 Flags | Camada vetorial | Sim | A camada na qual as flags do algoritmo e sua localização serão exibidas.
+
+Utilizando a ferramenta:
+![pontassoltas](https://github.com/raphael3653/help-qgis/blob/main/tutorial/identify-flag-gif/pontassoltas.gif)
 
 
 <h3>Identificar pontos duplicados intercamadas</h3><p>Esse processo busca por pontos de mesma geometria em diferentes camadas, considerando apenas a geometria das feições e ignorando a tupla de atributos. Os parâmetros necessários para executar o processo são os seguintes:</p>
