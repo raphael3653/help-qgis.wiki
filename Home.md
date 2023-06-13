@@ -19,7 +19,7 @@ Flags do tipo linha | Camada vetorial | Sim | Camada na qual serão exibidos os 
 Flags do tipo ponto | Camada vetorial | Sim | Camada na qual serão exibidos os flags do algoritmo do tipo ponto e seu local.
 
 
-Utilizando a ferramenta :
+Utilizando a ferramenta:
 
 ![identifyTerrainModelErrorsAlgorithm](https://github.com/raphael3653/help-qgis/blob/main/tutorial/identify-flag-gif/identifyTerrainModelErrorsAlgorithm.gif)
 
@@ -77,6 +77,9 @@ Layer de trecho drenagem | Lista de camadas vetoriais | Não |  Camada vetorial 
 Layer de curva de nível | Lista de camadas vetoriais | Não |   Camada vetorial de linhas representando as curvas de nível.
 Process is running inside model | Booleano | Não |  Indica se o algoritmo está sendo executado dentro de um model do QGIS.
 Flags do tipo ponto | Camada vetorial | Sim | Camada na qual serão exibidos os flags do algoritmo do tipo ponto e seu local.
+
+Utilizando a ferramenta:
+![identifiesintersectionsbetweencontourlinesanddrainagelines](https://github-com.translate.goog/raphael3653/help-qgis/blob/main/tutorial/identify-flag-gif/identifiesintersectionsbetweencontourlinesanddrainagelines.gif?_x_tr_sl=auto&_x_tr_tl=pt&_x_tr_hl=pt-BR)
 
 <!--StartFragment--><h3>Identifica pequenos buracos
 </h3><p>Este algoritmo permite identifica buracos (anéis interiores) nos polígonos, cuja área é menor que o tamanho máximo especificado pelo usuário.</p>
@@ -187,6 +190,10 @@ Camadas do tipo linha da cobertura terrestre | Lista de camadas vetoriais | Não
 Processar apenas feições selecionadas | Booleano | Não | Indica se o algoritmo deve ser executado apenas para as feições selecionadas das camadas de entrada.
 Flags | Camada vetorial | Sim | Camada na qual os flags do algoritmo e sua localização serão exibidos.
 
+Utilizando a ferramenta:
+![identifyduplicatedlinesbetweenlayers](https://github.com/raphael3653/help-qgis/blob/main/tutorial/identify-flag-gif/identifyduplicatedlinesbetweenlayers.gif)
+
+
 <h3>Identificar linhas pequenas</h3><p>Esse processo tem como objetivo identificar feições de primitiva do tipo linha que possuem comprimentos menores do que uma tolerância predefinida.</p><p>Os parâmetros do processo são os seguintes:</p>
 
 Parâmetro | Tipo | Opcional | Descrição
@@ -217,6 +224,9 @@ Parâmetro | Tipo | Opcional | Descrição
 Camadas do tipo polígono da cobertura terrestre | Lista de camadas vetoriais | Não | As camadas que serão processadas em busca de polígonos duplicados, considerando apenas a geometria das feições como se fossem uma camada única.
 Processar apenas feições selecionadas | Booleano | Não | Indica se o algoritmo deve ser executado apenas para as feições selecionadas das camadas de entrada.
 Flags | Camada vetorial | Sim | A camada na qual as flags do algoritmo e sua localização serão exibidas.
+
+Utilizando a ferramenta:
+![identifyduplicatedpolygonsbetweenlayers](https://github.com/raphael3653/help-qgis/blob/main/tutorial/identify-flag-gif/identifyduplicatedpolygonsbetweenlayers.gif)
 
 
 
@@ -253,6 +263,9 @@ Camadas do tipo ponto | Lista de camadas vetoriais | Não | Camadas que serão p
 Processar apenas feições selecionadas | Booleano | Não | Indica se o algoritmo deve ser executado apenas para as feições selecionadas das camadas de entrada.
 Flags | Camada vetorial | Sim | A camada na qual as flags do algoritmo e sua localização serão exibidas.
 
+Utilizando a ferramenta:
+![identifyduplicatedpointsbetweenlayers](https://github.com/raphael3653/help-qgis/blob/main/tutorial/identify-flag-gif/identifyduplicatedpointsbetweenlayers.gif)
+
 <h3>Identificar sobreposições</h3><p>Esse processo identifica feições de camadas do tipo polígono que se sobrepõem a outras feições dentro da mesma camada. Os parâmetros necessários para executar o processo são os seguintes:</p>
 
 Parâmetro | Tipo | Opcional | Descrição
@@ -271,6 +284,10 @@ Polygon Layers | Lista de camadas vetoriais | Sim | Camadas do tipo polígono qu
 Process only selected features | Booleano | Não | Indica se o algoritmo deve ser executado apenas para as feições selecionadas das camadas de entrada.
 Flags | Camada vetorial | Sim | A camada na qual as flags do algoritmo e sua localização serão exibidas.
 
+Utilizando a ferramenta:
+
+![identificarvérticesnãocompartilhadosembordascompartilhadas](https://github-com.translate.goog/raphael3653/help-qgis/blob/main/tutorial/identify-flag-gif/identificarv%C3%A9rticesn%C3%A3ocompartilhadosembordascompartilhadas.gif?_x_tr_sl=auto&_x_tr_tl=pt&_x_tr_hl=pt-BR)
+
 <h3>Identificar Vértices Não Compartilhados em Interseções</h3><p>Esse algoritmo tem como objetivo identificar interseções entre feições, tanto na mesma camada quanto em camadas diferentes, que não possuem um vértice compartilhado por todas as feições envolvidas. Ele considera que cada interseção deve ter um vértice correspondente em cada feição que se intersecta.</p><p>Os parâmetros necessários para executar o processo são os seguintes:</p>
 
 Parâmetro | Tipo | Opcional | Descrição
@@ -280,6 +297,9 @@ Polygon Layers | Lista de camadas vetoriais | Sim | Camadas do tipo polígono qu
 Process only selected features | Booleano | Não | Indica se o algoritmo deve ser executado apenas para as feições selecionadas das camadas de entrada.
 Search radius | Real | Não | Distância máxima que define quando um vértice é considerado próximo o suficiente de uma aresta para ser considerado "dividido" pelas feições.
 Flags | Camada vetorial | Sim | A camada na qual as flags do algoritmo e sua localização serão exibidas.
+
+Utilizando a ferramenta:
+![identificarvérticesnãocompartilhadoseminterseções](https://github-com.translate.goog/raphael3653/help-qgis/blob/main/tutorial/identify-flag-gif/identificarv%C3%A9rticesn%C3%A3ocompartilhadoseminterse%C3%A7%C3%B5es.gif?_x_tr_sl=auto&_x_tr_tl=pt&_x_tr_hl=pt-BR)
 
 <h3>Identificar Vértices Próximos a Bordas</h3><p>Esse algoritmo tem como objetivo identificar vértices de um mesmo polígono que estejam próximos a uma aresta do próprio polígono. Ele busca detectar situações em que o polígono "afina" demais, ou seja, possui vértices muito próximos às arestas, o que pode indicar problemas na geometria.</p><p>Os parâmetros necessários para executar o processo são os seguintes:</p>
 
@@ -298,12 +318,19 @@ Parâmetro | Tipo | Opcional | Descrição
 Input | Camada vetorial | Não | Camada vetorial dos segmentos de drenagem a serem processados.
 Identify Drainage Angle Issues Flags | Camada vetorial | Não | A camada na qual as flags do algoritmo e sua localização serão exibidas.
 
+
+Utilizando a ferramenta:
+![identifydrainageangleissues](https://github.com/raphael3653/help-qgis/blob/main/tutorial/identify-flag-gif/identifydrainageangleissues.gif)
+
 <h3>Identify Drainage Flow Issues</h3><p>Este algoritmo tem como objetivo identificar pontos que possam ter problemas de fluxo de drenagem, como sentidos diferentes.</p><p>Os parâmetros necessários para executar o processo são os seguintes:</p>
 
 Parâmetro | Tipo | Opcional | Descrição
 -- | -- | -- | --
 Input | Camada vetorial | Não | Camada vetorial dos segmentos de drenagem a serem processados.
 Identify Drainage Flow Issues Flags | Camada vetorial | Não | A camada na qual as flags do algoritmo e sua localização serão exibidas.
+
+Utilizando a ferramenta:
+![identifydrainageflowissues](https://github.com/raphael3653/help-qgis/blob/main/tutorial/identify-flag-gif/identifydrainageflowissues.gif)
 
 <h3>Identify Drainage Loops</h3><p>Este algoritmo tem como objetivo identificar loops em uma camada vetorial, onde um loop é definido como um vetor que se conecta novamente em si mesmo após algum percurso.</p><p>Os parâmetros necessários para executar o processo são os seguintes:</p>
 
